@@ -1,7 +1,7 @@
 # Leetcode Progress Tracker
 
 **Goal:** 3 problems per week. Build confidence across all core patterns.
-**Started:** _(fill in when you start)_
+**Started:** 2026-12-10
 
 ---
 
@@ -10,13 +10,14 @@
 
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
+| 2026-12-07 – 2026-12-13 | 1 | 3 | on track |
 
 ---
 
 ## Stats
-- Total solved: 0
-- Easy: 0 | Medium: 0 | Hard: 0
-- Tracker active since: _(fill in)_
+- Total solved: 1
+- Easy: 1 | Medium: 0 | Hard: 0
+- Tracker active since: 2026-12-10
 
 ---
 
@@ -25,6 +26,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-10 | 217 | Contains Duplicate | Easy | Arrays & Hashing | 1 | Accepted first submit (conf 4). Aha: "seen before?" → O(1) lookup. Didn't think of sorting alternative — lesson: transform-the-data move. Syntax: missing #include <vector> (LeetCode compiles, standalone doesn't). |
 
 ---
 
@@ -33,6 +35,7 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
+| 217 | Contains Duplicate | 2026-12-10 | 1 | 2.5 | 3 | 2026-12-13 | 0 | 0 |
 
 ---
 
@@ -61,7 +64,7 @@
 
 | Pattern | Target | Solved | Gap | Last New | Days Stale | Priority |
 |---------|--------|--------|-----|----------|------------|----------|
-| Arrays & Hashing | 10 | 0 | **10** | never | — | 🔥 urgent |
+| Arrays & Hashing | 10 | 1 | **9** | 2026-12-10 | 0 | 🟢 on track |
 | Two Pointers | 5 | 0 | **5** | never | — | 🔥 urgent |
 | Sliding Window | 6 | 0 | **6** | never | — | 🔥 urgent |
 | Stack | 7 | 0 | **7** | never | — | 🔥 urgent |
@@ -84,7 +87,7 @@
 
 | Category | Problems Solved | Coverage Notes |
 |----------|----------------|----------------|
-| Arrays & Hashing | 0 | Not started |
+| Arrays & Hashing | 1 | Started 2026-12-10 — #217 Contains Duplicate |
 | Two Pointers | 0 | Not started |
 | Sliding Window | 0 | Not started |
 | Stack | 0 | Not started |
@@ -120,3 +123,9 @@ _(none yet — start solving and patterns with high Gap will surface here)_
 
 ## Session Notes
 <!-- Add notes from each session here -->
+
+### 2026-12-10 — Session 1
+- Solved **#217 Contains Duplicate** (Easy, Arrays & Hashing) — accepted first submit, confidence 4.
+- **Aha:** "have I seen this value before?" → structure with O(1) lookup (hash set). Recurring trick — will show up in #1 Two Sum, #128 Longest Consecutive Sequence.
+- **Lesson:** didn't consider the sorting alternative (O(n log n) / O(1) space — duplicates become adjacent after sort). Habit to build: after an O(n) solution, ask "what if I sort / count / transform the data — does it get simpler?" Trade-offs: hash set wins on speed, sort wins on memory.
+- **Syntax lesson:** solution compiled on LeetCode but was missing `#include <vector>` — LeetCode's harness hides missing includes. Standalone compile catches it.
