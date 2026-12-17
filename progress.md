@@ -35,7 +35,8 @@
 
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
-| 217 | Contains Duplicate | 2026-12-10 | 1 | 2.5 | 3 | 2026-12-13 | 0 | 0 |
+
+*(none currently)*
 
 ---
 
@@ -54,8 +55,7 @@
 
 | # | Title | Pattern | Retired On | Reason |
 |---|-------|---------|------------|--------|
-
-*(none currently)*
+| 217 | Contains Duplicate | Arrays & Hashing | 2026-12-17 | Решена с 1-й попытки (conf 4); пользователь не видит ценности в повторении — outgrown |
 
 ---
 
@@ -129,3 +129,7 @@ _(none yet — start solving and patterns with high Gap will surface here)_
 - **Aha:** "have I seen this value before?" → structure with O(1) lookup (hash set). Recurring trick — will show up in #1 Two Sum, #128 Longest Consecutive Sequence.
 - **Lesson:** didn't consider the sorting alternative (O(n log n) / O(1) space — duplicates become adjacent after sort). Habit to build: after an O(n) solution, ask "what if I sort / count / transform the data — does it get simpler?" Trade-offs: hash set wins on speed, sort wins on memory.
 - **Syntax lesson:** solution compiled on LeetCode but was missing `#include <vector>` — LeetCode's harness hides missing includes. Standalone compile catches it.
+
+### 2026-12-17 — Session 2
+- **Retired #217 Contains Duplicate** — решена с 1-й попытки (conf 4), пользователь не хочет повторять. Паттерн засчитан; задача убрана из SM-2-очереди, осталась в Problem Log как история.
+- Предложена новая задача **#242 Valid Anagram** (Easy, Arrays & Hashing) — закрепляет паттерн «частоты» и массив-счётчик для малого диапазона (26 букв).
