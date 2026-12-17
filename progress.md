@@ -11,13 +11,13 @@
 | Week | Completed | Target | Status |
 |------|-----------|--------|--------|
 | 2026-12-07 – 2026-12-13 | 1 | 3 | on track |
-| 2026-12-14 – 2026-12-20 | 1 | 3 | on track |
+| 2026-12-14 – 2026-12-20 | 2 | 3 | on track |
 
 ---
 
 ## Stats
-- Total solved: 2
-- Easy: 2 | Medium: 0 | Hard: 0
+- Total solved: 3
+- Easy: 3 | Medium: 0 | Hard: 0
 - Tracker active since: 2026-12-10
 
 ---
@@ -27,6 +27,7 @@
 
 | Date | # | Title | Difficulty | Category | Attempts | Notes |
 |------|---|-------|------------|----------|----------|-------|
+| 2026-12-17 | 1 | Two Sum | Easy | Arrays & Hashing | 1 | Solved w/ LeetCode hint (conf 3). 2-pass: map value→list of indices + second pass + `i != idx`. Missed the canonical one-pass solution: store value→single index, "check complement before inserting" so same element never pairs with itself. Same question-membership as #217. |
 | 2026-12-17 | 242 | Valid Anagram | Easy | Arrays & Hashing | 1 | Solved via sort (O(n log n)); accepted (conf 4). Missed the array-of-frequencies solution (O(n)/O(1) space) — the actual teaching point. Lesson: "is anagram" = equal char frequencies; small known range (26 letters) → count-array, not hash. |
 | 2026-12-10 | 217 | Contains Duplicate | Easy | Arrays & Hashing | 1 | Accepted first submit (conf 4). Aha: "seen before?" → O(1) lookup. Didn't think of sorting alternative — lesson: transform-the-data move. Syntax: missing #include <vector> (LeetCode compiles, standalone doesn't). |
 
@@ -38,6 +39,7 @@
 | # | Title | Last Review | Reps | EF | Interval (d) | Next Review | Fails | Skips |
 |---|-------|-------------|------|------|--------------|-------------|-------|-------|
 | 242 | Valid Anagram | 2026-12-17 | 1 | 2.5 | 3 | 2026-12-20 | 0 | 0 |
+| 1 | Two Sum | 2026-12-17 | 1 | 2.5 | 3 | 2026-12-20 | 0 | 0 |
 
 ---
 
@@ -65,7 +67,7 @@
 
 | Pattern | Target | Solved | Gap | Last New | Days Stale | Priority |
 |---------|--------|--------|-----|----------|------------|----------|
-| Arrays & Hashing | 10 | 2 | **8** | 2026-12-17 | 0 | 🟢 on track |
+| Arrays & Hashing | 10 | 3 | **7** | 2026-12-17 | 0 | 🟢 on track |
 | Two Pointers | 5 | 0 | **5** | never | — | 🔥 urgent |
 | Sliding Window | 6 | 0 | **6** | never | — | 🔥 urgent |
 | Stack | 7 | 0 | **7** | never | — | 🔥 urgent |
@@ -88,7 +90,7 @@
 
 | Category | Problems Solved | Coverage Notes |
 |----------|----------------|----------------|
-| Arrays & Hashing | 2 | #217 Contains Duplicate, #242 Valid Anagram. Lesson to carry: small known range (26 letters) → count-array instead of hash. |
+| Arrays & Hashing | 3 | #217 Contains Duplicate, #242 Valid Anagram, #1 Two Sum. Lesson to carry: small known range → count-array; else hash. One-pass "check complement before insert" is the canonical #1 pattern. |
 | Two Pointers | 0 | Not started |
 | Sliding Window | 0 | Not started |
 | Stack | 0 | Not started |
@@ -135,3 +137,4 @@ _(none yet — start solving and patterns with high Gap will surface here)_
 - **Retired #217 Contains Duplicate** — решена с 1-й попытки (conf 4), пользователь не хочет повторять. Паттерн засчитан; задача убрана из SM-2-очереди, осталась в Problem Log как история.
 - **Solved #242 Valid Anagram** (Easy, Arrays & Hashing) — via `std::sort` (O(n log n)), accepted, confidence 4.
 - **Lesson (aha missed):** решил через сортировку, но не рассмотрел массив-счётчик частот. Ключевой инсайт #242: «быть анаграммой» ≡ «частоты символов равны»; диапазон известный и малый (26 латинских букв) → массив `int[26]` (O(n) время, O(1) память), не хэш-таблица. Связь с #217: там диапазон `-10^9..10^9` → нужен hash; здесь 26 букв → массив. Выбор структуры = диапазон значений.
+- **Solved #1 Two Sum** (Easy, Arrays & Hashing) — через hash-map, conf 3, решено с подсказкой из LeetCode. Решение было 2-проходное (map value→список индексов + `i != idx`). **Aha:** каноническое решение — однопроходное, «проверяем дополнение до вставки», один индекс на значение; самоспаривание исключено автоматически, не нужно ни списков, ни проверки `i != idx`. Вопрос-членство — прямое продолжение #217.
